@@ -1,0 +1,1 @@
+# Runtime dependencies: none (pure stdlib; Hermes internals are imported lazily).

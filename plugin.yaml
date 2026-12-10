@@ -1,0 +1,15 @@
+name: hermes-reply-resume
+label: Reply Resume
+kind: standalone
+version: 0.1.0
+description: >
+  Reply to an earlier message in a chat (WhatsApp swipe-reply, Telegram reply)
+  and Hermes continues the conversation that message came from, instead of the
+  current one. Finds the session among the same chat route's past sessions
+  (exact platform message id for your own messages, quoted-text match for the
+  bot's) and switches through the gateway's own /resume funnel. Pairs with
+  hermes-session-reset-policy: idle resets start fresh threads, replies bring
+  old ones back. No timers, no network, no background writes.
+author: Hams A
+provides_hooks:
+  - pre_gateway_dispatch
