@@ -1,5 +1,8 @@
 # hermes-reply-resume
 
+<p align="center"><img src="docs/banner.jpg" alt="hermes-reply-resume: reply to an old message and your Hermes agent picks up where you left off. Works with WhatsApp and Telegram, open source, MIT." width="100%"></p>
+
+
 [![tests](https://github.com/hamsahmedansari/hermes-reply-resume/actions/workflows/pytest.yml/badge.svg)](https://github.com/hamsahmedansari/hermes-reply-resume/actions/workflows/pytest.yml)
 [![release](https://img.shields.io/github/v/release/hamsahmedansari/hermes-reply-resume)](https://github.com/hamsahmedansari/hermes-reply-resume/releases)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
