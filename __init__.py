@@ -307,3 +307,4 @@ async def _maybe_resume(event: Any, gateway: Any, session_store: Any = None,
 
 def register(ctx: Any) -> None:
     ctx.register_hook("pre_gateway_dispatch", _maybe_resume)
+    logger.info("reply-resume v0.1.0 armed (pre_gateway_dispatch)")
